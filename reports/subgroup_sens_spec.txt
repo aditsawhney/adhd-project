@@ -1,0 +1,29 @@
+=== Sensitivity and specificity by subgroup (test set) ===
+
+model             group   n  adhd  sensitivity  sens_lo  sens_hi  specificity  spec_lo  spec_hi
+    B            Female  72    16        0.812    0.583    1.000        0.982    0.943    1.000
+    B              Male 118    57        0.930    0.861    0.984        0.869    0.778    0.948
+    B          under 10  66    32        0.906    0.800    1.000        0.971    0.900    1.000
+    B             10-13  75    27        0.926    0.810    1.000        0.938    0.860    1.000
+    B       14 and over  49    14        0.857    0.667    1.000        0.857    0.727    0.970
+    B under 14 (pooled) 141    59        0.915    0.836    0.981        0.951    0.899    0.988
+    B               All 190    73        0.904    0.830    0.963        0.923    0.872    0.966
+    A            Female  72    16        0.750    0.523    0.938        0.982    0.943    1.000
+    A              Male 118    57        0.930    0.855    0.984        0.934    0.865    0.985
+    A          under 10  66    32        0.875    0.750    0.971        0.971    0.900    1.000
+    A             10-13  75    27        0.926    0.815    1.000        0.979    0.930    1.000
+    A       14 and over  49    14        0.857    0.643    1.000        0.914    0.800    1.000
+    A under 14 (pooled) 141    59        0.898    0.814    0.966        0.976    0.938    1.000
+    A               All 190    73        0.890    0.812    0.956        0.957    0.916    0.991
+
+=== Gaps ===
+
+model                                  gap      metric  estimate  ci_low  ci_high  excludes_zero
+    B          sex gap (Female minus Male) sensitivity    -0.117  -0.351    0.066          False
+    B          sex gap (Female minus Male) specificity     0.113   0.021    0.208           True
+    B age gap (14 and over minus under 14) sensitivity    -0.058  -0.263    0.119          False
+    B age gap (14 and over minus under 14) specificity    -0.094  -0.232    0.025          False
+    A          sex gap (Female minus Male) sensitivity    -0.180  -0.420    0.024          False
+    A          sex gap (Female minus Male) specificity     0.048  -0.021    0.123          False
+    A age gap (14 and over minus under 14) sensitivity    -0.041  -0.267    0.132          False
+    A age gap (14 and over minus under 14) specificity    -0.061  -0.176    0.026          False

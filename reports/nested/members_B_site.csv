@@ -1,0 +1,22 @@
+variant,inner,held_out_site,rank,model,val_f1,best_params
+B,site,1,1,QDA,0.7961749022396019,{'clf__reg_param': 0.3}
+B,site,1,2,LogisticRegression,0.7922117258959364,{'clf__C': 0.01}
+B,site,1,3,SVM,0.776506312894453,"{'clf__C': 0.1, 'clf__gamma': 0.1, 'clf__kernel': 'rbf'}"
+B,site,3,1,SVM,0.6586850071968061,"{'clf__C': 1, 'clf__gamma': 1, 'clf__kernel': 'rbf'}"
+B,site,3,2,QDA,0.5858506481895128,{'clf__reg_param': 0.01}
+B,site,3,3,RandomForest,0.5406580818951953,"{'clf__max_depth': None, 'clf__min_samples_split': 2, 'clf__n_estimators': 200}"
+B,site,4,1,SVM,0.7672880484000326,"{'clf__C': 0.1, 'clf__gamma': 1, 'clf__kernel': 'rbf'}"
+B,site,4,2,QDA,0.636026936026936,{'clf__reg_param': 0.01}
+B,site,4,3,ExtraTrees,0.5803541274665894,"{'clf__max_depth': 10, 'clf__min_samples_split': 10, 'clf__n_estimators': 300}"
+B,site,5,1,SVM,0.5410121739058652,"{'clf__C': 10, 'clf__gamma': 1, 'clf__kernel': 'rbf'}"
+B,site,5,2,QDA,0.5280485491893079,{'clf__reg_param': 0.01}
+B,site,5,3,NaiveBayes,0.5190619397564874,{'clf__var_smoothing': 1e-07}
+B,site,6,1,SVM,0.6486709355618072,"{'clf__C': 1, 'clf__gamma': 1, 'clf__kernel': 'rbf'}"
+B,site,6,2,QDA,0.538034732952301,{'clf__reg_param': 0.1}
+B,site,6,3,NaiveBayes,0.5252538925328899,{'clf__var_smoothing': 1e-09}
+B,site,7,1,SVM,0.7124698663160202,"{'clf__C': 0.1, 'clf__gamma': 1, 'clf__kernel': 'rbf'}"
+B,site,7,2,RandomForest,0.5806824029384626,"{'clf__max_depth': None, 'clf__min_samples_split': 2, 'clf__n_estimators': 100}"
+B,site,7,3,QDA,0.579032116101312,{'clf__reg_param': 0.01}
+B,site,8,1,SVM,0.7167141500474834,"{'clf__C': 0.1, 'clf__gamma': 1, 'clf__kernel': 'rbf'}"
+B,site,8,2,RandomForest,0.5696701584519288,"{'clf__max_depth': 20, 'clf__min_samples_split': 5, 'clf__n_estimators': 200}"
+B,site,8,3,QDA,0.5595479516197108,{'clf__reg_param': 0.01}

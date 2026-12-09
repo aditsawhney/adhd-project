@@ -1,0 +1,86 @@
+=== Pooled LOSO by selection scheme ===
+variant scheme  roc_auc     f1  accuracy
+      A  fixed   0.7639 0.6816    0.8046
+      A random   0.7771 0.6724    0.7973
+      A   site   0.6637 0.6162    0.7698
+      B  fixed   0.7569 0.6378    0.7793
+      B random   0.7644 0.6393    0.7772
+      B   site   0.6481 0.5899    0.7592
+
+=== Site-level cluster bootstrap 95% intervals ===
+variant scheme  metric  estimate  ci_low  ci_high
+      A  fixed roc_auc    0.7639  0.5260   0.9650
+      A  fixed      f1    0.6816  0.1538   0.9096
+      A random roc_auc    0.7771  0.5400   0.9675
+      A random      f1    0.6724  0.1483   0.8991
+      A   site roc_auc    0.6637  0.3380   0.9323
+      A   site      f1    0.6162  0.1537   0.8270
+      B  fixed roc_auc    0.7569  0.3695   0.9520
+      B  fixed      f1    0.6378  0.1180   0.8734
+      B random roc_auc    0.7644  0.3817   0.9537
+      B random      f1    0.6393  0.1159   0.8774
+      B   site roc_auc    0.6481  0.3096   0.9118
+      B   site      f1    0.5899  0.1183   0.8125
+
+=== A minus B, site-level bootstrap ===
+scheme  metric  A_minus_B  ci_low  ci_high
+ fixed roc_auc     0.0071 -0.0352   0.2712
+ fixed      f1     0.0438 -0.0303   0.1321
+random roc_auc     0.0126 -0.0482   0.2790
+random      f1     0.0330 -0.0300   0.0996
+  site roc_auc     0.0156 -0.0441   0.0841
+  site      f1     0.0263 -0.0501   0.1167
+
+=== Top-ranked member chosen in each held-out fold ===
+variant  inner 
+A        fixed     XGBoost, XGBoost, XGBoost, XGBoost, XGBoost, X...
+         random    RandomForest, RandomForest, XGBoost, RandomFor...
+         site      XGBoost, XGBoost, XGBoost, NaiveBayes, QDA, SV...
+B        fixed     ExtraTrees, ExtraTrees, ExtraTrees, ExtraTrees...
+         random    ExtraTrees, RandomForest, ExtraTrees, RandomFo...
+         site                      QDA, SVM, SVM, SVM, SVM, SVM, SVM
+
+=== Per held-out site ===
+variant scheme  site   n  adhd  recall  specificity   auc
+      A  fixed     1 245   102   0.020        1.000 0.806
+      A  fixed     3  94    25   0.880        0.812 0.952
+      A  fixed     4  73    36   0.000        1.000 0.676
+      A  fixed     5 263   152   0.888        0.991 0.984
+      A  fixed     6 113    43   0.837        0.929 0.936
+      A  fixed     7  98     4   0.750        0.979   NaN
+      A  fixed     8  61     0     NaN        1.000   NaN
+      A random     1 245   102   0.020        1.000 0.836
+      A random     3  94    25   0.880        0.826 0.958
+      A random     4  73    36   0.000        1.000 0.537
+      A random     5 263   152   0.882        0.982 0.982
+      A random     6 113    43   0.837        0.929 0.903
+      A random     7  98     4   0.750        0.915   NaN
+      A random     8  61     0     NaN        1.000   NaN
+      A   site     1 245   102   0.020        1.000 0.361
+      A   site     3  94    25   0.880        0.768 0.900
+      A   site     4  73    36   0.000        1.000 0.638
+      A   site     5 263   152   0.730        0.982 0.968
+      A   site     6 113    43   0.860        0.814 0.909
+      A   site     7  98     4   0.750        1.000   NaN
+      A   site     8  61     0     NaN        1.000   NaN
+      B  fixed     1 245   102   0.000        1.000 0.114
+      B  fixed     3  94    25   0.880        0.986 0.933
+      B  fixed     4  73    36   0.000        1.000 0.691
+      B  fixed     5 263   152   0.816        0.982 0.974
+      B  fixed     6 113    43   0.837        0.943 0.938
+      B  fixed     7  98     4   0.500        0.766   NaN
+      B  fixed     8  61     0     NaN        0.967   NaN
+      B random     1 245   102   0.000        1.000 0.111
+      B random     3  94    25   0.880        0.986 0.929
+      B random     4  73    36   0.000        1.000 0.720
+      B random     5 263   152   0.829        0.982 0.976
+      B random     6 113    43   0.837        0.943 0.936
+      B random     7  98     4   0.750        0.713   NaN
+      B random     8  61     0     NaN        0.967   NaN
+      B   site     1 245   102   0.000        1.000 0.217
+      B   site     3  94    25   0.880        0.986 0.919
+      B   site     4  73    36   0.000        1.000 0.685
+      B   site     5 263   152   0.684        0.991 0.867
+      B   site     6 113    43   0.837        0.929 0.920
+      B   site     7  98     4   0.500        0.777   NaN
+      B   site     8  61     0     NaN        0.967   NaN

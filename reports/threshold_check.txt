@@ -1,0 +1,17 @@
+=== Test set at each operating point ===
+model             rule  threshold  sensitivity  specificity   ppv  flagged  sens_lo  sens_hi  spec_lo  spec_hi
+    B   0.50 (default)       0.50        0.904        0.923 0.880    0.395    0.829    0.967    0.869    0.967
+    B OOF sens >= 0.90       0.30        0.918        0.872 0.817    0.432    0.847    0.974    0.805    0.929
+    B OOF sens >= 0.95       0.10        0.945        0.564 0.575    0.632    0.886    0.987    0.472    0.656
+    A   0.50 (default)       0.50        0.890        0.957 0.929    0.368    0.815    0.957    0.917    0.991
+    A OOF sens >= 0.90       0.40        0.918        0.932 0.893    0.395    0.847    0.973    0.883    0.974
+    A OOF sens >= 0.95       0.15        0.932        0.838 0.782    0.458    0.866    0.985    0.769    0.902
+
+=== Nested LOSO at the same thresholds ===
+model             rule  threshold  pooled_sens  pooled_spec  site1_sens  site1_spec
+    B   0.50 (default)       0.50        0.517        0.938       0.000       1.000
+    B OOF sens >= 0.90       0.30        0.561        0.909       0.000       1.000
+    B OOF sens >= 0.95       0.10        0.848        0.468       0.814       0.035
+    A   0.50 (default)       0.50        0.544        0.954       0.020       1.000
+    A OOF sens >= 0.90       0.40        0.552        0.928       0.020       1.000
+    A OOF sens >= 0.95       0.15        0.652        0.737       0.147       1.000
